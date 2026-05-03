@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"D:\\\\AI\\\\perspicacious-ai\\\\frontend\\\\src\\\\app\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"D:\\\\AI\\\\perspicacious-ai\\\\frontend\\\\src\\\\components\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"D:\\\\AI\\\\perspicacious-ai\\\\frontend\\\\src\\\\lib\")",
+      "Bash(python3 -c ' *)",
+      "PowerShell(Get-Process -Name \"node\" -ErrorAction SilentlyContinue)",
+      "PowerShell(Stop-Process -Force -ErrorAction SilentlyContinue)",
+      "PowerShell($npmCmd = \"D:\\\\AI\\\\perspicacious-ai\\\\frontend\")"
+    ]
+  }
+}
